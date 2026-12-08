@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "9UgtF6o58H8=",
+  "success": true,
+  "projectFilePath": "G:\\assignments\\Security\\SafeVault.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BIlla Pirates\\.nuget\\packages\\bcrypt.net-next\\4.2.0\\bcrypt.net-next.4.2.0.nupkg.sha512",
+    "C:\\Users\\BIlla Pirates\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\BIlla Pirates\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\BIlla Pirates\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

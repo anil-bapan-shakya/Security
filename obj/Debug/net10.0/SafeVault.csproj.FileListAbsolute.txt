@@ -1,0 +1,12 @@
+G:\assignments\Security\bin\Debug\net10.0\SafeVault.deps.json
+G:\assignments\Security\bin\Debug\net10.0\SafeVault.dll
+G:\assignments\Security\bin\Debug\net10.0\SafeVault.pdb
+G:\assignments\Security\obj\Debug\net10.0\SafeVault.csproj.AssemblyReference.cache
+G:\assignments\Security\obj\Debug\net10.0\SafeVault.GeneratedMSBuildEditorConfig.editorconfig
+G:\assignments\Security\obj\Debug\net10.0\SafeVault.AssemblyInfoInputs.cache
+G:\assignments\Security\obj\Debug\net10.0\SafeVault.AssemblyInfo.cs
+G:\assignments\Security\obj\Debug\net10.0\SafeVault.csproj.CoreCompileInputs.cache
+G:\assignments\Security\obj\Debug\net10.0\SafeVault.dll
+G:\assignments\Security\obj\Debug\net10.0\refint\SafeVault.dll
+G:\assignments\Security\obj\Debug\net10.0\SafeVault.pdb
+G:\assignments\Security\obj\Debug\net10.0\ref\SafeVault.dll

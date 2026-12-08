@@ -1,0 +1,8 @@
+CREATE TABLE Users (
+    UserID INT PRIMARY KEY AUTO_INCREMENT,
+    Username VARCHAR(32) NOT NULL UNIQUE,
+    Email VARCHAR(100) NOT NULL,
+    PasswordHash VARCHAR(255) NOT NULL,
+    Role VARCHAR(20) NOT NULL DEFAULT 'User',
+    CONSTRAINT CK_Users_Role CHECK (Role IN ('Admin', 'User'))
+);
